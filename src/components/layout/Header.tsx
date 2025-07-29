@@ -37,11 +37,11 @@ const Header = () => {
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border-b border-border">
+    <header style={{backgroundColor:'rgba(0,0,0,0.3)', color:'white'}} className="sticky top-0 z-50 w-full  backdrop-blur supports-[backdrop-filter]:bg-background/60 border-b border-border">
       {/* Top announcement bar */}
-      <div className="bg-gradient-primary text-white text-center py-2 text-sm font-medium">
+      {/* <div className="bg-gradient-primary text-info text-center py-2 text-sm font-medium">
         🎯 Free shipping on orders over $75 | 30-day returns
-      </div>
+      </div> */}
 
       {/* Main header */}
       <div className="container mx-auto px-4">
